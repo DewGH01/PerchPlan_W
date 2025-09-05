@@ -1,0 +1,187 @@
+/* ContractorList.css - Glassmorphism Style (No Animations) */
+.contractor-list-container {
+  min-height: 100vh;
+  background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), 
+              url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2832&q=80') no-repeat center center fixed;
+  background-size: cover;
+  padding: 2rem;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.contractor-list-title {
+  color: white;
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 2rem;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+  font-weight: 600;
+}
+
+.contractor-list-title::after {
+  content: '';
+  display: block;
+  width: 80px;
+  height: 3px;
+  background: #455f11;
+  margin: 0.5rem auto;
+  border-radius: 2px;
+}
+
+.contractor-list-loading,
+.contractor-list-message,
+.contractor-list-empty-state {
+  text-align: center;
+  padding: 2rem;
+  border-radius: 15px;
+  font-size: 1.2rem;
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+  max-width: 500px;
+  margin: 2rem auto;
+}
+
+.contractor-list-loading {
+  background: rgba(69, 95, 17, 0.2);
+  color: #fff;
+  border: 1px solid rgba(69, 95, 17, 0.3);
+}
+
+.contractor-list-message {
+  background: rgba(220, 53, 69, 0.2);
+  color: #dc3545;
+  border: 1px solid rgba(220, 53, 69, 0.3);
+}
+
+.contractor-list-empty-state {
+  background: rgba(255, 255, 255, 0.1);
+  color: rgba(255, 255, 255, 0.8);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/* Contractor Cards Grid */
+.contractor-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 2rem;
+  padding: 1rem;
+}
+
+.contractor-card {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  overflow: hidden;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  transition: all 0.3s ease;
+}
+
+.contractor-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.4);
+  border-color: rgba(69, 95, 17, 0.5);
+}
+
+.contractor-card-image {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.contractor-card-content {
+  padding: 1.5rem;
+}
+
+.contractor-card-name {
+  color: white;
+  font-size: 1.5rem;
+  margin-bottom: 0.8rem;
+  border-bottom: 2px solid #455f11;
+  padding-bottom: 0.5rem;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+.contractor-card-specialty {
+  color: white;
+  font-weight: 600;
+  font-size: 1.1rem;
+  margin-bottom: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.contractor-card-description {
+  color: rgba(255, 255, 255, 0.9);
+  line-height: 1.5;
+  margin-bottom: 1.2rem;
+  font-size: 0.95rem;
+}
+
+.contractor-card-contact-info {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 10px;
+  padding: 1rem;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.contractor-card-contact-info p {
+  color: rgba(255, 255, 255, 0.8);
+  margin-bottom: 0.5rem;
+  font-size: 0.9rem;
+}
+
+.contractor-card-contact-info p:last-child {
+  margin-bottom: 0;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .contractor-list-container {
+    padding: 1rem;
+  }
+  
+  .contractor-list-title {
+    font-size: 2rem;
+  }
+  
+  .contractor-cards-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    padding: 0.5rem;
+  }
+  
+  .contractor-card-content {
+    padding: 1.2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .contractor-list-container {
+    padding: 0.5rem;
+  }
+  
+  .contractor-list-title {
+    font-size: 1.8rem;
+  }
+  
+  .contractor-card-name {
+    font-size: 1.3rem;
+  }
+}
+
+/* Loading background for images */
+.contractor-card-image {
+  background: linear-gradient(90deg, rgba(255,255,255,0.1) 0%, rgba(255,255,255,0.2) 50%, rgba(255,255,255,0.1) 100%);
+  background-size: 200% 100%;
+}
+
+/* Specialty badge effect */
+.contractor-card-specialty {
+  display: inline-block;
+  background: rgba(69, 95, 17, 0.2);
+  padding: 0.3rem 0.8rem;
+  border-radius: 20px;
+  border: 1px solid rgba(69, 95, 17, 0.3);
+}

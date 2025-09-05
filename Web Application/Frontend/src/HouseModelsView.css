@@ -1,0 +1,235 @@
+/* HouseModelsView.css - Glassmorphism Style */
+.house-models-view {
+  min-height: 100vh;
+  background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), 
+              url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2832&q=80') no-repeat center center fixed;
+  background-size: cover;
+  padding: 2rem;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.house-models-view h2 {
+  color: white;
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 2rem;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+  font-weight: 600;
+}
+
+.house-models-view > p {
+  padding: 1rem;
+  border-radius: 10px;
+  text-align: center;
+  font-weight: 500;
+  margin-bottom: 1.5rem;
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+}
+
+/* House Models Grid */
+.house-models-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  gap: 2rem;
+  padding: 1rem;
+}
+
+.house-model-card {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  overflow: hidden;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  transition: all 0.3s ease;
+  animation: fadeIn 0.6s ease;
+}
+
+.house-model-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.4);
+  border-color: rgba(69, 95, 17, 0.5);
+}
+
+.house-model-image {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.house-model-card:hover .house-model-image {
+  transform: scale(1.05);
+}
+
+.house-model-info {
+  padding: 1.5rem;
+}
+
+.house-model-info h3 {
+  color: white;
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  border-bottom: 2px solid #455f11;
+  padding-bottom: 0.5rem;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+.house-model-info p {
+  color: rgba(255, 255, 255, 0.9);
+  margin-bottom: 0.8rem;
+  line-height: 1.5;
+}
+
+.house-model-info p:last-of-type {
+  margin-bottom: 0;
+}
+
+/* Price styling */
+.house-model-info p:nth-of-type(2) {
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 1.2rem;
+}
+
+/* Perch styling */
+.house-model-info p:nth-of-type(3) {
+  color: rgba(255, 255, 255, 0.8);
+  font-style: italic;
+}
+
+/* No house models message */
+.house-models-grid > p {
+  grid-column: 1 / -1;
+  text-align: center;
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 1.2rem;
+  padding: 2rem;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 15px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+}
+
+/* Message styling */
+.house-models-view > p {
+  background: rgba(40, 167, 69, 0.2);
+  color: #28a745;
+  border: 1px solid rgba(40, 167, 69, 0.3);
+}
+
+.house-models-view > p.error {
+  background: rgba(220, 53, 69, 0.2);
+  color: #dc3545;
+  border: 1px solid rgba(220, 53, 69, 0.3);
+}
+
+/* Animation for elements */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.house-model-card {
+  animation: fadeIn 0.6s ease;
+}
+
+.house-model-card:nth-child(1) { animation-delay: 0.1s; }
+.house-model-card:nth-child(2) { animation-delay: 0.2s; }
+.house-model-card:nth-child(3) { animation-delay: 0.3s; }
+.house-model-card:nth-child(4) { animation-delay: 0.4s; }
+.house-model-card:nth-child(5) { animation-delay: 0.5s; }
+.house-model-card:nth-child(6) { animation-delay: 0.6s; }
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .house-models-view {
+    padding: 1rem;
+  }
+  
+  .house-models-view h2 {
+    font-size: 2rem;
+  }
+  
+  .house-models-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    padding: 0.5rem;
+  }
+  
+  .house-model-info {
+    padding: 1.2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .house-models-view {
+    padding: 0.5rem;
+  }
+  
+  .house-models-view h2 {
+    font-size: 1.8rem;
+  }
+  
+  .house-model-info h3 {
+    font-size: 1.3rem;
+  }
+}
+
+/* Loading animation for images */
+.house-model-image {
+  background: linear-gradient(90deg, rgba(255,255,255,0.1) 0%, rgba(255,255,255,0.2) 50%, rgba(255,255,255,0.1) 100%);
+  background-size: 200% 100%;
+}
+
+.house-model-image.loading {
+  animation: loading 1.5s infinite;
+}
+
+@keyframes loading {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+/* Container for the view */
+.house-models-view {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+/* Section title decoration */
+.house-models-view h2::after {
+  content: '';
+  display: block;
+  width: 60px;
+  height: 3px;
+  background: #455f11;
+  margin: 0.5rem auto;
+  border-radius: 2px;
+}
+
+/* Card hover effects */
+.house-model-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.1), transparent);
+  transition: left 0.5s;
+}
+
+.house-model-card:hover::before {
+  left: 100%;
+}

@@ -1,0 +1,510 @@
+/* AdminHousePlan.css - Glassmorphism Style */
+.admin-house-plan-container {
+  min-height: 100vh;
+  background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), 
+              url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2832&q=80') no-repeat center center fixed;
+  background-size: cover;
+  padding: 2rem;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.admin-house-plan-content {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  padding: 2.5rem;
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+}
+
+.admin-house-plan-title {
+  color: white;
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 2rem;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+  font-weight: 600;
+}
+
+.admin-house-plan-title::after {
+  content: '';
+  display: block;
+  width: 80px;
+  height: 3px;
+  background: #455f11;
+  margin: 0.5rem auto;
+  border-radius: 2px;
+}
+
+.admin-house-plan-message {
+  text-align: center;
+  padding: 1rem;
+  border-radius: 10px;
+  margin-bottom: 1.5rem;
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+}
+
+.admin-house-plan-message.success {
+  background: rgba(40, 167, 69, 0.2);
+  color: #28a745;
+  border: 1px solid rgba(40, 167, 69, 0.3);
+}
+
+.admin-house-plan-message.error {
+  background: rgba(220, 53, 69, 0.2);
+  color: #dc3545;
+  border: 1px solid rgba(220, 53, 69, 0.3);
+}
+
+.admin-house-plan-form-section {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-radius: 15px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 2rem;
+  margin-bottom: 2.5rem;
+}
+
+.admin-house-plan-subtitle {
+  color: white;
+  font-size: 1.8rem;
+  margin-bottom: 1.5rem;
+  text-align: center;
+  border-bottom: 2px solid #455f11;
+  padding-bottom: 0.5rem;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+.admin-house-plan-section-title {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 1.2rem;
+  margin: 1.5rem 0 1rem 0;
+  text-align: center;
+}
+
+.admin-house-plan-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.admin-house-plan-form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.2rem;
+}
+
+.admin-house-plan-form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.admin-house-plan-label {
+  color: rgba(255, 255, 255, 0.9);
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+  font-size: 1rem;
+}
+
+.required {
+  color: #dc3545;
+}
+
+.admin-house-plan-input,
+.admin-house-plan-textarea,
+.admin-house-plan-file-input {
+  padding: 1rem;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 10px;
+  color: white;
+  font-size: 1rem;
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+  transition: all 0.3s ease;
+}
+
+.admin-house-plan-input::placeholder,
+.admin-house-plan-textarea::placeholder {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.admin-house-plan-input:focus,
+.admin-house-plan-textarea:focus {
+  outline: none;
+  border-color: #455f11;
+  box-shadow: 0 0 0 2px rgba(69, 95, 17, 0.3);
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.admin-house-plan-textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+.admin-house-plan-file-input {
+  padding: 0.8rem;
+}
+
+.admin-house-plan-file-input::-webkit-file-upload-button {
+  background: rgba(69, 95, 17, 0.5);
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-right: 1rem;
+  transition: background 0.3s ease;
+}
+
+.admin-house-plan-file-input::-webkit-file-upload-button:hover {
+  background: rgba(69, 95, 17, 0.7);
+}
+
+.admin-house-plan-image-preview {
+  width: 150px;
+  height: 150px;
+  object-fit: contain;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  margin-top: 0.5rem;
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.admin-house-plan-checkbox-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 0.8rem;
+  margin-bottom: 1rem;
+}
+
+.admin-house-plan-checkbox-group {
+  display: flex;
+  align-items: center;
+}
+
+.admin-house-plan-checkbox {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 18px;
+  height: 18px;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 4px;
+  cursor: pointer;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+.admin-house-plan-checkbox:checked {
+  background: #455f11;
+  border-color: #455f11;
+}
+
+.admin-house-plan-checkbox:checked::after {
+  content: '✓';
+  position: absolute;
+  color: white;
+  font-size: 12px;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.admin-house-plan-checkbox-label {
+  color: rgba(255, 255, 255, 0.9);
+  margin-left: 0.5rem;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.admin-house-plan-button-group {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.admin-house-plan-submit-btn,
+.admin-house-plan-cancel-btn {
+  padding: 1rem 2rem;
+  border: none;
+  border-radius: 10px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+}
+
+.admin-house-plan-submit-btn {
+  background: rgba(69, 95, 17, 0.7);
+  color: white;
+}
+
+.admin-house-plan-submit-btn:hover:not(:disabled) {
+  background: rgba(69, 95, 17, 0.9);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.admin-house-plan-cancel-btn {
+  background: rgba(136, 136, 136, 0.7);
+  color: white;
+}
+
+.admin-house-plan-cancel-btn:hover:not(:disabled) {
+  background: rgba(136, 136, 136, 0.9);
+  transform: translateY(-2px);
+}
+
+.admin-house-plan-submit-btn:disabled,
+.admin-house-plan-cancel-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.admin-house-plan-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.admin-house-plan-card {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-radius: 15px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  overflow: hidden;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.admin-house-plan-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.4);
+  border-color: rgba(69, 95, 17, 0.5);
+}
+
+.admin-house-plan-card-image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.admin-house-plan-card-content {
+  padding: 1.5rem;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.admin-house-plan-card-title {
+  color: white;
+  font-size: 1.4rem;
+  margin-bottom: 1rem;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+.admin-house-plan-card-description {
+  color: rgba(255, 255, 255, 0.9);
+  line-height: 1.5;
+  margin-bottom: 1rem;
+  font-size: 0.95rem;
+  flex: 1;
+}
+
+.admin-house-plan-card-details {
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 0.9rem;
+  margin-bottom: 1rem;
+}
+
+.admin-house-plan-card-details p {
+  margin-bottom: 0.5rem;
+}
+
+.detail-label {
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.admin-house-plan-card-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.8rem;
+  margin-top: auto;
+}
+
+.admin-house-plan-edit-btn,
+.admin-house-plan-delete-btn {
+  padding: 0.6rem 1rem;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+}
+
+.admin-house-plan-edit-btn {
+  background: rgba(0, 123, 255, 0.7);
+  color: white;
+}
+
+.admin-house-plan-edit-btn:hover:not(:disabled) {
+  background: rgba(0, 123, 255, 0.9);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.admin-house-plan-delete-btn {
+  background: rgba(220, 53, 69, 0.7);
+  color: white;
+}
+
+.admin-house-plan-delete-btn:hover:not(:disabled) {
+  background: rgba(220, 53, 69, 0.9);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.admin-house-plan-edit-btn:disabled,
+.admin-house-plan-delete-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.admin-house-plan-empty {
+  text-align: center;
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 1.1rem;
+  padding: 3rem;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 15px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+  grid-column: 1 / -1;
+}
+
+.admin-house-plan-loading {
+  text-align: center;
+  padding: 3rem;
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 1.2rem;
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0% { opacity: 1; }
+  50% { opacity: 0.7; }
+  100% { opacity: 1; }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.admin-house-plan-content {
+  animation: fadeIn 0.6s ease;
+}
+
+.admin-house-plan-card {
+  animation: fadeIn 0.6s ease;
+}
+
+@media (max-width: 1024px) {
+  .admin-house-plan-form-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .admin-house-plan-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .admin-house-plan-container {
+    padding: 1rem;
+  }
+  
+  .admin-house-plan-content {
+    padding: 1.5rem;
+  }
+  
+  .admin-house-plan-title {
+    font-size: 2rem;
+  }
+  
+  .admin-house-plan-form-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .admin-house-plan-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .admin-house-plan-button-group {
+    flex-direction: column;
+  }
+  
+  .admin-house-plan-card-actions {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 480px) {
+  .admin-house-plan-container {
+    padding: 0.5rem;
+  }
+  
+  .admin-house-plan-title {
+    font-size: 1.8rem;
+  }
+  
+  .admin-house-plan-subtitle {
+    font-size: 1.5rem;
+  }
+  
+  .admin-house-plan-input,
+  .admin-house-plan-textarea,
+  .admin-house-plan-file-input {
+    padding: 0.8rem;
+  }
+}
+
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+input[type="number"] {
+  -moz-appearance: textfield;
+  appearance: textfield;
+}
